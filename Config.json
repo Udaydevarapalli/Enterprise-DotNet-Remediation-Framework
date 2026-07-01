@@ -1,0 +1,53 @@
+{
+  "Mode": "Remediate",
+  "LogPath": "C:\\Windows\\Temp\\DotNetRemediation.log",
+  "RemoveEndOfSupport": true,
+  "InstallLatestAfterEOS": true,
+  "RemoveOlderSupportedPatchVersions": true,
+  "InstallMissingComponents": false,
+  "Architectures": [
+    "x64",
+    "x86"
+  ],
+  "Components": [
+    {
+      "Name": ".NET Runtime",
+      "Type": "Runtime",
+      "Enabled": true,
+      "RuntimeName": "Microsoft.NETCore.App",
+      "RequiredVersion": "8.0.28",
+      "SupportedMajorVersion": 8,
+      "InstallerX64": "dotnet-runtime-x64.exe",
+      "InstallerX86": "dotnet-runtime-x86.exe"
+    },
+    {
+      "Name": "ASP.NET Core Runtime",
+      "Type": "AspNetRuntime",
+      "Enabled": true,
+      "RuntimeName": "Microsoft.AspNetCore.App",
+      "RequiredVersion": "8.0.28",
+      "SupportedMajorVersion": 8,
+      "InstallerX64": "aspnetcore-runtime-x64.exe",
+      "InstallerX86": "aspnetcore-runtime-x86.exe"
+    },
+    {
+      "Name": "Windows Desktop Runtime",
+      "Type": "DesktopRuntime",
+      "Enabled": true,
+      "RuntimeName": "Microsoft.WindowsDesktop.App",
+      "RequiredVersion": "8.0.28",
+      "SupportedMajorVersion": 8,
+      "InstallerX64": "windowsdesktop-runtime-x64.exe",
+      "InstallerX86": "windowsdesktop-runtime-x86.exe"
+    },
+    {
+      "Name": ".NET SDK",
+      "Type": "SDK",
+      "Enabled": true,
+      "RequiredVersion": "8.0.422",
+      "SupportedMajorVersion": 8,
+      "InstallerX64": "dotnet-sdk-x64.exe",
+      "InstallerX86": "dotnet-sdk-x86.exe"
+    }
+  ]
+}
